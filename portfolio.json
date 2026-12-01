@@ -1,26 +1,12 @@
 {
-  "cash": 52.545491790825935,
+  "cash": 1252.9428767910558,
   "positions": {
-    "QQQ": {
-      "shares": 15,
-      "entry": 650.760009765625,
-      "stop": 647.51,
-      "target": 657.27,
-      "pattern": "Momentum breakout"
-    },
     "AAPL": {
-      "shares": 4,
-      "entry": 358.70001220703125,
-      "stop": 356.91,
-      "target": 362.29,
-      "pattern": "MA pullback"
-    },
-    "TQQQ": {
-      "shares": 3,
-      "entry": 48.84000015258789,
-      "stop": 48.6,
-      "target": 49.33,
-      "pattern": "Momentum breakout"
+      "shares": 29,
+      "entry": 352.3858947753906,
+      "stop": 350.62,
+      "target": 355.91,
+      "pattern": "RSI+VWAP reversion"
     }
   },
   "history": [
@@ -3215,6 +3201,38 @@
       "shares": 3,
       "price": 48.84,
       "pattern": "Momentum breakout"
+    },
+    {
+      "time": "2026-11-30T22:32:47-05:00",
+      "action": "SELL (TAKE-PROFIT)",
+      "ticker": "QQQ",
+      "shares": 15,
+      "price": 657.97,
+      "pnl": 108.15
+    },
+    {
+      "time": "2026-11-30T22:32:47-05:00",
+      "action": "SELL (STOP-LOSS)",
+      "ticker": "AAPL",
+      "shares": 4,
+      "price": 352.39,
+      "pnl": -25.26
+    },
+    {
+      "time": "2026-11-30T22:32:47-05:00",
+      "action": "SELL (TAKE-PROFIT)",
+      "ticker": "TQQQ",
+      "shares": 3,
+      "price": 50.44,
+      "pnl": 4.8
+    },
+    {
+      "time": "2026-11-30T22:32:47-05:00",
+      "action": "BUY",
+      "ticker": "AAPL",
+      "shares": 29,
+      "price": 352.39,
+      "pattern": "RSI+VWAP reversion"
     }
   ],
   "daily_snapshots": []

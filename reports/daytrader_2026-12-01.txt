@@ -1,0 +1,8 @@
+DAY-TRADER · Tuesday, December 01 03:32
+----------------------------------------
+Total value:   $11,472.13
+All-time P&L:  +$1,472.13 (+14.72%)
+Realized P&L:  +$2,023.38
+Closed trades: 201  |  Win rate: 37%
+Open now:      1
+  AAPL: 29 sh @ $352.39 (RSI+VWAP reversion), now $352.39 (+0.00)
