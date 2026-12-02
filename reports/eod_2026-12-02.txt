@@ -1,0 +1,15 @@
+🔔 END-OF-DAY REPORT · Wednesday, December 02
+==========================================
+💰 Account value    $11,431.24
+📈 Day's realized   +$0.00
+📊 All-time P&L     +$1,431.24 (+14.31%)
+
+Trades opened today:  2
+Trades closed today:  0
+No trades closed today.
+
+Today's trades:
+  BUY 1 SPY @ $739.14 [ORB breakout]
+  BUY 1 TSLA @ $424.98 [ORB breakout]
+
+Positions still open:  3
