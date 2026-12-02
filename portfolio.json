@@ -1,5 +1,5 @@
 {
-  "cash": 1252.9428767910558,
+  "cash": 88.24079114347285,
   "positions": {
     "AAPL": {
       "shares": 29,
@@ -7,6 +7,20 @@
       "stop": 350.62,
       "target": 355.91,
       "pattern": "RSI+VWAP reversion"
+    },
+    "SPY": {
+      "shares": 1,
+      "entry": 739.1400146484375,
+      "stop": 735.44,
+      "target": 746.53,
+      "pattern": "ORB breakout"
+    },
+    "TSLA": {
+      "shares": 1,
+      "entry": 424.9800109863281,
+      "stop": 422.86,
+      "target": 429.23,
+      "pattern": "ORB breakout"
     }
   },
   "history": [
@@ -3233,6 +3247,22 @@
       "shares": 29,
       "price": 352.39,
       "pattern": "RSI+VWAP reversion"
+    },
+    {
+      "time": "2026-12-02T06:34:03-05:00",
+      "action": "BUY",
+      "ticker": "SPY",
+      "shares": 1,
+      "price": 739.14,
+      "pattern": "ORB breakout"
+    },
+    {
+      "time": "2026-12-02T06:34:04-05:00",
+      "action": "BUY",
+      "ticker": "TSLA",
+      "shares": 1,
+      "price": 424.98,
+      "pattern": "ORB breakout"
     }
   ],
   "daily_snapshots": []

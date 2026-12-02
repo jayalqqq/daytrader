@@ -1,0 +1,10 @@
+DAY-TRADER · Wednesday, December 02 11:34
+----------------------------------------
+Total value:   $11,437.45
+All-time P&L:  +$1,437.45 (+14.37%)
+Realized P&L:  +$2,023.38
+Closed trades: 201  |  Win rate: 37%
+Open now:      3
+  AAPL: 29 sh @ $352.39 (RSI+VWAP reversion), now $351.21 (-34.10)
+  SPY: 1 sh @ $739.14 (ORB breakout), now $739.14 (+0.00)
+  TSLA: 1 sh @ $424.98 (ORB breakout), now $424.98 (+0.00)
