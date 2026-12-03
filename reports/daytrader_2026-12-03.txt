@@ -1,10 +1,10 @@
-DAY-TRADER · Thursday, December 03 15:36
+DAY-TRADER · Thursday, December 03 20:31
 ----------------------------------------
-Total value:   $11,234.05
-All-time P&L:  +$1,234.05 (+12.34%)
+Total value:   $11,271.84
+All-time P&L:  +$1,271.84 (+12.72%)
 Realized P&L:  +$1,799.33
 Closed trades: 202  |  Win rate: 37%
 Open now:      3
-  SPY: 1 sh @ $739.14 (ORB breakout), now $736.41 (-2.73)
-  TSLA: 1 sh @ $424.98 (ORB breakout), now $424.79 (-0.20)
-  QQQ: 13 sh @ $669.53 (ORB breakout), now $669.44 (-1.17)
+  SPY: 1 sh @ $739.14 (ORB breakout), now $738.70 (-0.45)
+  TSLA: 1 sh @ $424.98 (ORB breakout), now $425.44 (+0.46)
+  QQQ: 13 sh @ $669.53 (ORB breakout), now $672.12 (+33.67)
