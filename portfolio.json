@@ -1,13 +1,6 @@
 {
-  "cash": 88.24079114347285,
+  "cash": 1370.1410012417418,
   "positions": {
-    "AAPL": {
-      "shares": 29,
-      "entry": 352.3858947753906,
-      "stop": 350.62,
-      "target": 355.91,
-      "pattern": "RSI+VWAP reversion"
-    },
     "SPY": {
       "shares": 1,
       "entry": 739.1400146484375,
@@ -20,6 +13,13 @@
       "entry": 424.9800109863281,
       "stop": 422.86,
       "target": 429.23,
+      "pattern": "ORB breakout"
+    },
+    "QQQ": {
+      "shares": 13,
+      "entry": 669.530029296875,
+      "stop": 666.18,
+      "target": 676.23,
       "pattern": "ORB breakout"
     }
   },
@@ -3262,6 +3262,22 @@
       "ticker": "TSLA",
       "shares": 1,
       "price": 424.98,
+      "pattern": "ORB breakout"
+    },
+    {
+      "time": "2026-12-03T10:36:29-05:00",
+      "action": "SELL (STOP-LOSS)",
+      "ticker": "AAPL",
+      "shares": 29,
+      "price": 344.66,
+      "pnl": -224.05
+    },
+    {
+      "time": "2026-12-03T10:36:30-05:00",
+      "action": "BUY",
+      "ticker": "QQQ",
+      "shares": 13,
+      "price": 669.53,
       "pattern": "ORB breakout"
     }
   ],
