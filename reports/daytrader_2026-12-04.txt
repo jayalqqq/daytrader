@@ -1,10 +1,9 @@
-DAY-TRADER · Friday, December 04 08:46
+DAY-TRADER · Friday, December 04 21:21
 ----------------------------------------
-Total value:   $11,271.26
-All-time P&L:  +$1,271.26 (+12.71%)
-Realized P&L:  +$1,799.33
-Closed trades: 202  |  Win rate: 37%
-Open now:      3
-  SPY: 1 sh @ $739.14 (ORB breakout), now $739.03 (-0.11)
-  TSLA: 1 sh @ $424.98 (ORB breakout), now $424.65 (-0.33)
-  QQQ: 13 sh @ $669.53 (ORB breakout), now $672.11 (+33.54)
+Total value:   $11,007.69
+All-time P&L:  +$1,007.69 (+10.08%)
+Realized P&L:  +$1,579.13
+Closed trades: 205  |  Win rate: 37%
+Open now:      2
+  NVDA: 71 sh @ $138.63 (Momentum breakout), now $138.63 (+0.00)
+  SOXL: 27 sh @ $38.19 (RSI+VWAP reversion), now $38.19 (+0.00)
