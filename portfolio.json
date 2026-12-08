@@ -1,5 +1,5 @@
 {
-  "cash": 134.23180211454567,
+  "cash": 373.9318994351023,
   "positions": {
     "SPY": {
       "shares": 12,
@@ -14,13 +14,6 @@
       "stop": 640.86,
       "target": 650.52,
       "pattern": "MA pullback"
-    },
-    "UPRO": {
-      "shares": 2,
-      "entry": 118.37000274658203,
-      "stop": 117.78,
-      "target": 119.55,
-      "pattern": "Momentum breakout"
     }
   },
   "history": [
@@ -3359,6 +3352,14 @@
       "shares": 2,
       "price": 118.37,
       "pattern": "Momentum breakout"
+    },
+    {
+      "time": "2026-12-08T18:54:21-05:00",
+      "action": "SELL (TAKE-PROFIT)",
+      "ticker": "UPRO",
+      "shares": 2,
+      "price": 119.91,
+      "pnl": 3.08
     }
   ],
   "daily_snapshots": []
