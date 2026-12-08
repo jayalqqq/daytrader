@@ -1,0 +1,10 @@
+DAY-TRADER · Tuesday, December 08 02:46
+----------------------------------------
+Total value:   $10,312.45
+All-time P&L:  +$312.45 (+3.12%)
+Realized P&L:  +$894.08
+Closed trades: 207  |  Win rate: 36%
+Open now:      3
+  SPY: 12 sh @ $721.11 (Momentum breakout), now $721.11 (+0.00)
+  QQQ: 2 sh @ $644.08 (MA pullback), now $644.08 (+0.00)
+  UPRO: 2 sh @ $118.37 (Momentum breakout), now $118.37 (+0.00)

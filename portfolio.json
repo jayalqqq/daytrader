@@ -1,19 +1,26 @@
 {
-  "cash": 133.82967103201008,
+  "cash": 134.23180211454567,
   "positions": {
-    "NVDA": {
-      "shares": 71,
-      "entry": 138.6300048828125,
-      "stop": 137.94,
-      "target": 140.02,
+    "SPY": {
+      "shares": 12,
+      "entry": 721.1099853515625,
+      "stop": 717.5,
+      "target": 728.32,
       "pattern": "Momentum breakout"
     },
-    "SOXL": {
-      "shares": 27,
-      "entry": 38.189998626708984,
-      "stop": 38.0,
-      "target": 38.57,
-      "pattern": "RSI+VWAP reversion"
+    "QQQ": {
+      "shares": 2,
+      "entry": 644.0800170898438,
+      "stop": 640.86,
+      "target": 650.52,
+      "pattern": "MA pullback"
+    },
+    "UPRO": {
+      "shares": 2,
+      "entry": 118.37000274658203,
+      "stop": 117.78,
+      "target": 119.55,
+      "pattern": "Momentum breakout"
     }
   },
   "history": [
@@ -3312,6 +3319,46 @@
       "shares": 27,
       "price": 38.19,
       "pattern": "RSI+VWAP reversion"
+    },
+    {
+      "time": "2026-12-07T21:46:45-05:00",
+      "action": "SELL (STOP-LOSS)",
+      "ticker": "NVDA",
+      "shares": 71,
+      "price": 130.82,
+      "pnl": -554.51
+    },
+    {
+      "time": "2026-12-07T21:46:45-05:00",
+      "action": "SELL (STOP-LOSS)",
+      "ticker": "SOXL",
+      "shares": 27,
+      "price": 33.35,
+      "pnl": -130.54
+    },
+    {
+      "time": "2026-12-07T21:46:45-05:00",
+      "action": "BUY",
+      "ticker": "SPY",
+      "shares": 12,
+      "price": 721.11,
+      "pattern": "Momentum breakout"
+    },
+    {
+      "time": "2026-12-07T21:46:45-05:00",
+      "action": "BUY",
+      "ticker": "QQQ",
+      "shares": 2,
+      "price": 644.08,
+      "pattern": "MA pullback"
+    },
+    {
+      "time": "2026-12-07T21:46:47-05:00",
+      "action": "BUY",
+      "ticker": "UPRO",
+      "shares": 2,
+      "price": 118.37,
+      "pattern": "Momentum breakout"
     }
   ],
   "daily_snapshots": []
