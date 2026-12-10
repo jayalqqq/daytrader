@@ -1,0 +1,10 @@
+DAY-TRADER · Thursday, December 10 03:56
+----------------------------------------
+Total value:   $10,375.67
+All-time P&L:  +$375.67 (+3.76%)
+Realized P&L:  +$916.62
+Closed trades: 209  |  Win rate: 37%
+Open now:      3
+  SPY: 12 sh @ $721.11 (Momentum breakout), now $724.63 (+42.24)
+  QQQ: 2 sh @ $653.81 (Momentum breakout), now $653.81 (+0.00)
+  NVDA: 2 sh @ $132.89 (Momentum breakout), now $132.89 (+0.00)

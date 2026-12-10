@@ -1,5 +1,5 @@
 {
-  "cash": 373.9318994351023,
+  "cash": 106.71139066129871,
   "positions": {
     "SPY": {
       "shares": 12,
@@ -10,10 +10,17 @@
     },
     "QQQ": {
       "shares": 2,
-      "entry": 644.0800170898438,
-      "stop": 640.86,
-      "target": 650.52,
-      "pattern": "MA pullback"
+      "entry": 653.8099975585938,
+      "stop": 650.54,
+      "target": 660.35,
+      "pattern": "Momentum breakout"
+    },
+    "NVDA": {
+      "shares": 2,
+      "entry": 132.88999938964844,
+      "stop": 132.23,
+      "target": 134.22,
+      "pattern": "Momentum breakout"
     }
   },
   "history": [
@@ -3360,6 +3367,30 @@
       "shares": 2,
       "price": 119.91,
       "pnl": 3.08
+    },
+    {
+      "time": "2026-12-09T22:55:58-05:00",
+      "action": "SELL (TAKE-PROFIT)",
+      "ticker": "QQQ",
+      "shares": 2,
+      "price": 653.81,
+      "pnl": 19.46
+    },
+    {
+      "time": "2026-12-09T22:55:59-05:00",
+      "action": "BUY",
+      "ticker": "QQQ",
+      "shares": 2,
+      "price": 653.81,
+      "pattern": "Momentum breakout"
+    },
+    {
+      "time": "2026-12-09T22:56:00-05:00",
+      "action": "BUY",
+      "ticker": "NVDA",
+      "shares": 2,
+      "price": 132.89,
+      "pattern": "Momentum breakout"
     }
   ],
   "daily_snapshots": []
