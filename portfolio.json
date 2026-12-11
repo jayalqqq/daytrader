@@ -1,26 +1,26 @@
 {
-  "cash": 106.71139066129871,
+  "cash": 37.28490319639468,
   "positions": {
     "SPY": {
       "shares": 12,
-      "entry": 721.1099853515625,
-      "stop": 717.5,
-      "target": 728.32,
-      "pattern": "Momentum breakout"
+      "entry": 703.4199829101562,
+      "stop": 699.9,
+      "target": 710.45,
+      "pattern": "RSI+VWAP reversion"
     },
     "QQQ": {
       "shares": 2,
-      "entry": 653.8099975585938,
-      "stop": 650.54,
-      "target": 660.35,
-      "pattern": "Momentum breakout"
+      "entry": 632.4199829101562,
+      "stop": 629.26,
+      "target": 638.74,
+      "pattern": "RSI+VWAP reversion"
     },
-    "NVDA": {
-      "shares": 2,
-      "entry": 132.88999938964844,
-      "stop": 132.23,
-      "target": 134.22,
-      "pattern": "Momentum breakout"
+    "TQQQ": {
+      "shares": 7,
+      "entry": 44.33000183105469,
+      "stop": 44.11,
+      "target": 44.77,
+      "pattern": "RSI+VWAP reversion"
     }
   },
   "history": [
@@ -3391,6 +3391,54 @@
       "shares": 2,
       "price": 132.89,
       "pattern": "Momentum breakout"
+    },
+    {
+      "time": "2026-12-11T01:23:35-05:00",
+      "action": "SELL (STOP-LOSS)",
+      "ticker": "SPY",
+      "shares": 12,
+      "price": 703.42,
+      "pnl": -212.28
+    },
+    {
+      "time": "2026-12-11T01:23:35-05:00",
+      "action": "SELL (STOP-LOSS)",
+      "ticker": "QQQ",
+      "shares": 2,
+      "price": 632.42,
+      "pnl": -42.78
+    },
+    {
+      "time": "2026-12-11T01:23:35-05:00",
+      "action": "SELL (STOP-LOSS)",
+      "ticker": "NVDA",
+      "shares": 2,
+      "price": 125.43,
+      "pnl": -14.91
+    },
+    {
+      "time": "2026-12-11T01:23:35-05:00",
+      "action": "BUY",
+      "ticker": "SPY",
+      "shares": 12,
+      "price": 703.42,
+      "pattern": "RSI+VWAP reversion"
+    },
+    {
+      "time": "2026-12-11T01:23:36-05:00",
+      "action": "BUY",
+      "ticker": "QQQ",
+      "shares": 2,
+      "price": 632.42,
+      "pattern": "RSI+VWAP reversion"
+    },
+    {
+      "time": "2026-12-11T01:23:37-05:00",
+      "action": "BUY",
+      "ticker": "TQQQ",
+      "shares": 7,
+      "price": 44.33,
+      "pattern": "RSI+VWAP reversion"
     }
   ],
   "daily_snapshots": []
