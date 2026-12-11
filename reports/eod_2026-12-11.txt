@@ -1,0 +1,21 @@
+🔔 END-OF-DAY REPORT · Friday, December 11
+==========================================
+💰 Account value    $10,053.47
+📈 Day's realized   $-269.97
+📊 All-time P&L     +$53.47 (+0.53%)
+
+Trades opened today:  3
+Trades closed today:  3
+Win rate today:       0%  (0W / 3L)
+Best trade:           NVDA $-14.91
+Worst trade:          SPY $-212.28
+
+Today's trades:
+  SELL (STOP-LOSS) 12 SPY @ $703.42  ($-212.28)
+  SELL (STOP-LOSS) 2 QQQ @ $632.42  ($-42.78)
+  SELL (STOP-LOSS) 2 NVDA @ $125.43  ($-14.91)
+  BUY 12 SPY @ $703.42 [RSI+VWAP reversion]
+  BUY 2 QQQ @ $632.42 [RSI+VWAP reversion]
+  BUY 7 TQQQ @ $44.33 [RSI+VWAP reversion]
+
+Positions still open:  3
