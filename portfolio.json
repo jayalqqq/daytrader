@@ -1,5 +1,5 @@
 {
-  "cash": 37.28490319639468,
+  "cash": 29.40431143194479,
   "positions": {
     "SPY": {
       "shares": 12,
@@ -8,18 +8,18 @@
       "target": 710.45,
       "pattern": "RSI+VWAP reversion"
     },
-    "QQQ": {
-      "shares": 2,
-      "entry": 632.4199829101562,
-      "stop": 629.26,
-      "target": 638.74,
+    "AAPL": {
+      "shares": 4,
+      "entry": 338.45001220703125,
+      "stop": 336.76,
+      "target": 341.83,
       "pattern": "RSI+VWAP reversion"
     },
-    "TQQQ": {
-      "shares": 7,
-      "entry": 44.33000183105469,
-      "stop": 44.11,
-      "target": 44.77,
+    "NVDA": {
+      "shares": 2,
+      "entry": 127.41999816894531,
+      "stop": 126.78,
+      "target": 128.69,
       "pattern": "RSI+VWAP reversion"
     }
   },
@@ -3438,6 +3438,38 @@
       "ticker": "TQQQ",
       "shares": 7,
       "price": 44.33,
+      "pattern": "RSI+VWAP reversion"
+    },
+    {
+      "time": "2026-12-12T01:20:57-05:00",
+      "action": "SELL (TAKE-PROFIT)",
+      "ticker": "QQQ",
+      "shares": 2,
+      "price": 640.41,
+      "pnl": 15.98
+    },
+    {
+      "time": "2026-12-12T01:20:57-05:00",
+      "action": "SELL (TAKE-PROFIT)",
+      "ticker": "TQQQ",
+      "shares": 7,
+      "price": 45.94,
+      "pnl": 11.23
+    },
+    {
+      "time": "2026-12-12T01:20:58-05:00",
+      "action": "BUY",
+      "ticker": "AAPL",
+      "shares": 4,
+      "price": 338.45,
+      "pattern": "RSI+VWAP reversion"
+    },
+    {
+      "time": "2026-12-12T01:20:58-05:00",
+      "action": "BUY",
+      "ticker": "NVDA",
+      "shares": 2,
+      "price": 127.42,
       "pattern": "RSI+VWAP reversion"
     }
   ],
