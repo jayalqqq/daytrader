@@ -1,5 +1,5 @@
 {
-  "cash": 86.37157611090137,
+  "cash": 86.12703611761529,
   "positions": {
     "SPY": {
       "shares": 12,
@@ -17,9 +17,9 @@
     },
     "NVDA": {
       "shares": 2,
-      "entry": 123.55000305175781,
-      "stop": 122.93,
-      "target": 124.79,
+      "entry": 122.2699966430664,
+      "stop": 121.66,
+      "target": 123.49,
       "pattern": "RSI+VWAP reversion"
     }
   },
@@ -3518,6 +3518,22 @@
       "ticker": "NVDA",
       "shares": 2,
       "price": 123.55,
+      "pattern": "RSI+VWAP reversion"
+    },
+    {
+      "time": "2026-12-15T09:57:34-05:00",
+      "action": "SELL (STOP-LOSS)",
+      "ticker": "NVDA",
+      "shares": 2,
+      "price": 122.27,
+      "pnl": -2.56
+    },
+    {
+      "time": "2026-12-15T09:57:35-05:00",
+      "action": "BUY",
+      "ticker": "NVDA",
+      "shares": 2,
+      "price": 122.27,
       "pattern": "RSI+VWAP reversion"
     }
   ],
