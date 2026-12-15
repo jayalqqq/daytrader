@@ -1,0 +1,10 @@
+DAY-TRADER · Tuesday, December 15 10:32
+----------------------------------------
+Total value:   $9,965.67
+All-time P&L:  $-34.33 (-0.34%)
+Realized P&L:  +$570.36
+Closed trades: 217  |  Win rate: 36%
+Open now:      3
+  SPY: 12 sh @ $697.39 (RSI+VWAP reversion), now $697.39 (+0.00)
+  QQQ: 2 sh @ $631.76 (RSI+VWAP reversion), now $631.76 (+0.00)
+  NVDA: 2 sh @ $123.55 (RSI+VWAP reversion), now $123.55 (+0.00)
