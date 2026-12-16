@@ -1,25 +1,25 @@
 {
-  "cash": 86.12703611761529,
+  "cash": 76.37373571783607,
   "positions": {
     "SPY": {
       "shares": 12,
-      "entry": 697.3900146484375,
-      "stop": 693.9,
-      "target": 704.36,
+      "entry": 688.530029296875,
+      "stop": 685.09,
+      "target": 695.42,
       "pattern": "RSI+VWAP reversion"
     },
     "QQQ": {
       "shares": 2,
-      "entry": 631.760009765625,
-      "stop": 628.6,
-      "target": 638.08,
+      "entry": 626.3400268554688,
+      "stop": 623.21,
+      "target": 632.6,
       "pattern": "RSI+VWAP reversion"
     },
     "NVDA": {
       "shares": 2,
-      "entry": 122.2699966430664,
-      "stop": 121.66,
-      "target": 123.49,
+      "entry": 119.12999725341797,
+      "stop": 118.53,
+      "target": 120.32,
       "pattern": "RSI+VWAP reversion"
     }
   },
@@ -3534,6 +3534,54 @@
       "ticker": "NVDA",
       "shares": 2,
       "price": 122.27,
+      "pattern": "RSI+VWAP reversion"
+    },
+    {
+      "time": "2026-12-16T01:19:48-05:00",
+      "action": "SELL (STOP-LOSS)",
+      "ticker": "SPY",
+      "shares": 12,
+      "price": 688.53,
+      "pnl": -106.32
+    },
+    {
+      "time": "2026-12-16T01:19:48-05:00",
+      "action": "SELL (STOP-LOSS)",
+      "ticker": "QQQ",
+      "shares": 2,
+      "price": 626.34,
+      "pnl": -10.84
+    },
+    {
+      "time": "2026-12-16T01:19:48-05:00",
+      "action": "SELL (STOP-LOSS)",
+      "ticker": "NVDA",
+      "shares": 2,
+      "price": 119.13,
+      "pnl": -6.28
+    },
+    {
+      "time": "2026-12-16T01:19:48-05:00",
+      "action": "BUY",
+      "ticker": "SPY",
+      "shares": 12,
+      "price": 688.53,
+      "pattern": "RSI+VWAP reversion"
+    },
+    {
+      "time": "2026-12-16T01:19:49-05:00",
+      "action": "BUY",
+      "ticker": "QQQ",
+      "shares": 2,
+      "price": 626.34,
+      "pattern": "RSI+VWAP reversion"
+    },
+    {
+      "time": "2026-12-16T01:19:49-05:00",
+      "action": "BUY",
+      "ticker": "NVDA",
+      "shares": 2,
+      "price": 119.13,
       "pattern": "RSI+VWAP reversion"
     }
   ],
