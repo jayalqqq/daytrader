@@ -1,10 +1,10 @@
-DAY-TRADER · Wednesday, December 16 09:10
+DAY-TRADER · Wednesday, December 16 21:30
 ----------------------------------------
-Total value:   $9,829.67
-All-time P&L:  $-170.33 (-1.70%)
-Realized P&L:  +$444.36
-Closed trades: 221  |  Win rate: 36%
+Total value:   $9,943.40
+All-time P&L:  $-56.60 (-0.57%)
+Realized P&L:  +$567.96
+Closed trades: 224  |  Win rate: 37%
 Open now:      3
-  SPY: 12 sh @ $688.53 (RSI+VWAP reversion), now $688.53 (+0.00)
-  QQQ: 2 sh @ $626.34 (RSI+VWAP reversion), now $626.34 (+0.00)
-  NVDA: 2 sh @ $119.13 (RSI+VWAP reversion), now $119.13 (+0.00)
+  QQQ: 14 sh @ $638.85 (ORB breakout), now $638.85 (+0.00)
+  AMD: 1 sh @ $453.90 (ORB breakout), now $453.90 (+0.00)
+  SOXL: 13 sh @ $35.97 (ORB breakout), now $35.97 (+0.00)

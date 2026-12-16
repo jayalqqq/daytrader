@@ -1,26 +1,26 @@
 {
-  "cash": 76.37373571783607,
+  "cash": 77.9281845589311,
   "positions": {
-    "SPY": {
-      "shares": 12,
-      "entry": 688.530029296875,
-      "stop": 685.09,
-      "target": 695.42,
-      "pattern": "RSI+VWAP reversion"
-    },
     "QQQ": {
-      "shares": 2,
-      "entry": 626.3400268554688,
-      "stop": 623.21,
-      "target": 632.6,
-      "pattern": "RSI+VWAP reversion"
+      "shares": 14,
+      "entry": 638.8499755859375,
+      "stop": 635.66,
+      "target": 645.24,
+      "pattern": "ORB breakout"
     },
-    "NVDA": {
-      "shares": 2,
-      "entry": 119.12999725341797,
-      "stop": 118.53,
-      "target": 120.32,
-      "pattern": "RSI+VWAP reversion"
+    "AMD": {
+      "shares": 1,
+      "entry": 453.8999938964844,
+      "stop": 451.63,
+      "target": 458.44,
+      "pattern": "ORB breakout"
+    },
+    "SOXL": {
+      "shares": 13,
+      "entry": 35.974998474121094,
+      "stop": 35.8,
+      "target": 36.33,
+      "pattern": "ORB breakout"
     }
   },
   "history": [
@@ -3583,6 +3583,54 @@
       "shares": 2,
       "price": 119.13,
       "pattern": "RSI+VWAP reversion"
+    },
+    {
+      "time": "2026-12-16T16:30:25-05:00",
+      "action": "SELL (TAKE-PROFIT)",
+      "ticker": "SPY",
+      "shares": 12,
+      "price": 696.09,
+      "pnl": 90.72
+    },
+    {
+      "time": "2026-12-16T16:30:25-05:00",
+      "action": "SELL (TAKE-PROFIT)",
+      "ticker": "QQQ",
+      "shares": 2,
+      "price": 638.85,
+      "pnl": 25.02
+    },
+    {
+      "time": "2026-12-16T16:30:26-05:00",
+      "action": "SELL (TAKE-PROFIT)",
+      "ticker": "NVDA",
+      "shares": 2,
+      "price": 123.06,
+      "pnl": 7.86
+    },
+    {
+      "time": "2026-12-16T16:30:26-05:00",
+      "action": "BUY",
+      "ticker": "QQQ",
+      "shares": 14,
+      "price": 638.85,
+      "pattern": "ORB breakout"
+    },
+    {
+      "time": "2026-12-16T16:30:28-05:00",
+      "action": "BUY",
+      "ticker": "AMD",
+      "shares": 1,
+      "price": 453.9,
+      "pattern": "ORB breakout"
+    },
+    {
+      "time": "2026-12-16T16:30:30-05:00",
+      "action": "BUY",
+      "ticker": "SOXL",
+      "shares": 13,
+      "price": 35.97,
+      "pattern": "ORB breakout"
     }
   ],
   "daily_snapshots": []
