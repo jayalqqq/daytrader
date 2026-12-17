@@ -1,0 +1,10 @@
+DAY-TRADER · Thursday, December 17 01:23
+----------------------------------------
+Total value:   $9,943.40
+All-time P&L:  $-56.60 (-0.57%)
+Realized P&L:  +$567.96
+Closed trades: 224  |  Win rate: 37%
+Open now:      3
+  QQQ: 14 sh @ $638.85 (ORB breakout), now $638.85 (+0.00)
+  AMD: 1 sh @ $453.90 (ORB breakout), now $453.90 (+0.00)
+  SOXL: 13 sh @ $35.97 (ORB breakout), now $35.97 (+0.00)
