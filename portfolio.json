@@ -1,26 +1,26 @@
 {
-  "cash": 77.9281845589311,
+  "cash": 128.52075970846676,
   "positions": {
-    "QQQ": {
-      "shares": 14,
-      "entry": 638.8499755859375,
-      "stop": 635.66,
-      "target": 645.24,
-      "pattern": "ORB breakout"
-    },
-    "AMD": {
-      "shares": 1,
-      "entry": 453.8999938964844,
-      "stop": 451.63,
-      "target": 458.44,
-      "pattern": "ORB breakout"
-    },
-    "SOXL": {
+    "SPY": {
       "shares": 13,
-      "entry": 35.974998474121094,
-      "stop": 35.8,
-      "target": 36.33,
-      "pattern": "ORB breakout"
+      "entry": 717.1099853515625,
+      "stop": 713.52,
+      "target": 724.28,
+      "pattern": "MA pullback"
+    },
+    "QQQ": {
+      "shares": 1,
+      "entry": 664.6599731445312,
+      "stop": 661.34,
+      "target": 671.31,
+      "pattern": "MA pullback"
+    },
+    "AAPL": {
+      "shares": 1,
+      "entry": 329.7149963378906,
+      "stop": 328.07,
+      "target": 333.01,
+      "pattern": "MA pullback"
     }
   },
   "history": [
@@ -3631,6 +3631,54 @@
       "shares": 13,
       "price": 35.97,
       "pattern": "ORB breakout"
+    },
+    {
+      "time": "2026-12-17T13:12:23-05:00",
+      "action": "SELL (TAKE-PROFIT)",
+      "ticker": "QQQ",
+      "shares": 14,
+      "price": 664.66,
+      "pnl": 361.34
+    },
+    {
+      "time": "2026-12-17T13:12:24-05:00",
+      "action": "SELL (TAKE-PROFIT)",
+      "ticker": "AMD",
+      "shares": 1,
+      "price": 499.27,
+      "pnl": 45.37
+    },
+    {
+      "time": "2026-12-17T13:12:24-05:00",
+      "action": "SELL (TAKE-PROFIT)",
+      "ticker": "SOXL",
+      "shares": 13,
+      "price": 44.1,
+      "pnl": 105.56
+    },
+    {
+      "time": "2026-12-17T13:12:24-05:00",
+      "action": "BUY",
+      "ticker": "SPY",
+      "shares": 13,
+      "price": 717.11,
+      "pattern": "MA pullback"
+    },
+    {
+      "time": "2026-12-17T13:12:25-05:00",
+      "action": "BUY",
+      "ticker": "QQQ",
+      "shares": 1,
+      "price": 664.66,
+      "pattern": "MA pullback"
+    },
+    {
+      "time": "2026-12-17T13:12:26-05:00",
+      "action": "BUY",
+      "ticker": "AAPL",
+      "shares": 1,
+      "price": 329.71,
+      "pattern": "MA pullback"
     }
   ],
   "daily_snapshots": []
