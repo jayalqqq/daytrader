@@ -1,10 +1,10 @@
-DAY-TRADER · Thursday, December 17 18:12
+DAY-TRADER · Thursday, December 17 22:07
 ----------------------------------------
-Total value:   $10,445.16
-All-time P&L:  +$445.16 (+4.45%)
+Total value:   $10,472.93
+All-time P&L:  +$472.93 (+4.73%)
 Realized P&L:  +$1,080.23
 Closed trades: 227  |  Win rate: 37%
 Open now:      3
-  SPY: 13 sh @ $717.11 (MA pullback), now $717.10 (-0.13)
-  QQQ: 1 sh @ $664.66 (MA pullback), now $664.63 (-0.03)
-  AAPL: 1 sh @ $329.71 (MA pullback), now $329.71 (-0.00)
+  SPY: 13 sh @ $717.11 (MA pullback), now $719.09 (+25.74)
+  QQQ: 1 sh @ $664.66 (MA pullback), now $667.54 (+2.88)
+  AAPL: 1 sh @ $329.71 (MA pullback), now $328.70 (-1.01)
