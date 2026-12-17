@@ -1,14 +1,21 @@
 🔔 END-OF-DAY REPORT · Thursday, December 17
 ==========================================
-💰 Account value    $9,943.40
-📈 Day's realized   +$0.00
-📊 All-time P&L     $-56.60 (-0.57%)
+💰 Account value    $10,472.93
+📈 Day's realized   +$512.27
+📊 All-time P&L     +$472.93 (+4.73%)
 
-Trades opened today:  0
-Trades closed today:  0
-No trades closed today.
+Trades opened today:  3
+Trades closed today:  3
+Win rate today:       100%  (3W / 0L)
+Best trade:           QQQ +$361.34
+Worst trade:          AMD +$45.37
 
 Today's trades:
-  (none)
+  SELL (TAKE-PROFIT) 14 QQQ @ $664.66  (+$361.34)
+  SELL (TAKE-PROFIT) 1 AMD @ $499.27  (+$45.37)
+  SELL (TAKE-PROFIT) 13 SOXL @ $44.10  (+$105.56)
+  BUY 13 SPY @ $717.11 [MA pullback]
+  BUY 1 QQQ @ $664.66 [MA pullback]
+  BUY 1 AAPL @ $329.71 [MA pullback]
 
 Positions still open:  3
