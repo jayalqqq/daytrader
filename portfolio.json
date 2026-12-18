@@ -1,25 +1,11 @@
 {
-  "cash": 128.52075970846676,
+  "cash": 1120.5286522408169,
   "positions": {
-    "SPY": {
-      "shares": 13,
-      "entry": 717.1099853515625,
-      "stop": 713.52,
-      "target": 724.28,
-      "pattern": "MA pullback"
-    },
-    "QQQ": {
-      "shares": 1,
-      "entry": 664.6599731445312,
-      "stop": 661.34,
-      "target": 671.31,
-      "pattern": "MA pullback"
-    },
-    "AAPL": {
-      "shares": 1,
-      "entry": 329.7149963378906,
-      "stop": 328.07,
-      "target": 333.01,
+    "NVDA": {
+      "shares": 68,
+      "entry": 138.81210327148438,
+      "stop": 138.12,
+      "target": 140.2,
       "pattern": "MA pullback"
     }
   },
@@ -3678,6 +3664,38 @@
       "ticker": "AAPL",
       "shares": 1,
       "price": 329.71,
+      "pattern": "MA pullback"
+    },
+    {
+      "time": "2026-12-18T12:58:16-05:00",
+      "action": "SELL (TAKE-PROFIT)",
+      "ticker": "SPY",
+      "shares": 13,
+      "price": 725.4,
+      "pnl": 107.77
+    },
+    {
+      "time": "2026-12-18T12:58:16-05:00",
+      "action": "SELL (TAKE-PROFIT)",
+      "ticker": "QQQ",
+      "shares": 1,
+      "price": 673.94,
+      "pnl": 9.28
+    },
+    {
+      "time": "2026-12-18T12:58:16-05:00",
+      "action": "SELL (TAKE-PROFIT)",
+      "ticker": "AAPL",
+      "shares": 1,
+      "price": 337.03,
+      "pnl": 7.32
+    },
+    {
+      "time": "2026-12-18T12:58:17-05:00",
+      "action": "BUY",
+      "ticker": "NVDA",
+      "shares": 68,
+      "price": 138.81,
       "pattern": "MA pullback"
     }
   ],
