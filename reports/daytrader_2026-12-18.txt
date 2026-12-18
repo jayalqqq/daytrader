@@ -1,8 +1,10 @@
-DAY-TRADER · Friday, December 18 17:58
+DAY-TRADER · Friday, December 18 21:46
 ----------------------------------------
-Total value:   $10,559.95
-All-time P&L:  +$559.95 (+5.60%)
-Realized P&L:  +$1,204.60
-Closed trades: 230  |  Win rate: 38%
-Open now:      1
-  NVDA: 68 sh @ $138.81 (MA pullback), now $138.82 (+0.20)
+Total value:   $10,714.13
+All-time P&L:  +$714.13 (+7.14%)
+Realized P&L:  +$1,369.02
+Closed trades: 231  |  Win rate: 39%
+Open now:      3
+  SPY: 13 sh @ $727.31 (Momentum breakout), now $727.31 (+0.00)
+  QQQ: 1 sh @ $677.80 (Momentum breakout), now $677.80 (+0.00)
+  AAPL: 1 sh @ $338.03 (ORB breakout), now $338.03 (+0.00)
