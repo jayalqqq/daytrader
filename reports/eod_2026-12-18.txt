@@ -1,0 +1,23 @@
+🔔 END-OF-DAY REPORT · Friday, December 18
+==========================================
+💰 Account value    $10,714.13
+📈 Day's realized   +$288.79
+📊 All-time P&L     +$714.13 (+7.14%)
+
+Trades opened today:  4
+Trades closed today:  4
+Win rate today:       100%  (4W / 0L)
+Best trade:           NVDA +$164.42
+Worst trade:          AAPL +$7.32
+
+Today's trades:
+  SELL (TAKE-PROFIT) 13 SPY @ $725.40  (+$107.77)
+  SELL (TAKE-PROFIT) 1 QQQ @ $673.94  (+$9.28)
+  SELL (TAKE-PROFIT) 1 AAPL @ $337.03  (+$7.32)
+  BUY 68 NVDA @ $138.81 [MA pullback]
+  SELL (TAKE-PROFIT) 68 NVDA @ $141.23  (+$164.42)
+  BUY 13 SPY @ $727.31 [Momentum breakout]
+  BUY 1 QQQ @ $677.80 [Momentum breakout]
+  BUY 1 AAPL @ $338.03 [ORB breakout]
+
+Positions still open:  3
