@@ -1,5 +1,5 @@
 {
-  "cash": 243.27115704733677,
+  "cash": 242.9292470436747,
   "positions": {
     "SPY": {
       "shares": 13,
@@ -17,9 +17,9 @@
     },
     "AAPL": {
       "shares": 1,
-      "entry": 338.0299987792969,
-      "stop": 336.34,
-      "target": 341.41,
+      "entry": 341.9100036621094,
+      "stop": 340.2,
+      "target": 345.33,
       "pattern": "ORB breakout"
     }
   },
@@ -3742,6 +3742,22 @@
       "ticker": "AAPL",
       "shares": 1,
       "price": 338.03,
+      "pattern": "ORB breakout"
+    },
+    {
+      "time": "2026-12-21T16:26:24-05:00",
+      "action": "SELL (TAKE-PROFIT)",
+      "ticker": "AAPL",
+      "shares": 1,
+      "price": 341.91,
+      "pnl": 3.88
+    },
+    {
+      "time": "2026-12-21T16:26:25-05:00",
+      "action": "BUY",
+      "ticker": "AAPL",
+      "shares": 1,
+      "price": 341.91,
       "pattern": "ORB breakout"
     }
   ],
