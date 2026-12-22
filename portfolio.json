@@ -1,18 +1,11 @@
 {
-  "cash": 242.9292470436747,
+  "cash": 910.4352318764384,
   "positions": {
     "SPY": {
       "shares": 13,
       "entry": 727.3099975585938,
       "stop": 723.67,
       "target": 734.58,
-      "pattern": "Momentum breakout"
-    },
-    "QQQ": {
-      "shares": 1,
-      "entry": 677.7999877929688,
-      "stop": 674.41,
-      "target": 684.58,
       "pattern": "Momentum breakout"
     },
     "AAPL": {
@@ -3759,6 +3752,14 @@
       "shares": 1,
       "price": 341.91,
       "pattern": "ORB breakout"
+    },
+    {
+      "time": "2026-12-22T14:48:16-05:00",
+      "action": "SELL (STOP-LOSS)",
+      "ticker": "QQQ",
+      "shares": 1,
+      "price": 667.84,
+      "pnl": -9.96
     }
   ],
   "daily_snapshots": []
