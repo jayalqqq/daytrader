@@ -1,5 +1,5 @@
 {
-  "cash": 240.92565658957312,
+  "cash": 240.2484266091045,
   "positions": {
     "SPY": {
       "shares": 13,
@@ -17,9 +17,9 @@
     },
     "QQQ": {
       "shares": 1,
-      "entry": 669.1749877929688,
-      "stop": 665.83,
-      "target": 675.87,
+      "entry": 677.22998046875,
+      "stop": 673.84,
+      "target": 684.0,
       "pattern": "Momentum breakout"
     }
   },
@@ -3774,6 +3774,22 @@
       "ticker": "QQQ",
       "shares": 1,
       "price": 669.17,
+      "pattern": "Momentum breakout"
+    },
+    {
+      "time": "2026-12-23T18:48:52-05:00",
+      "action": "SELL (TAKE-PROFIT)",
+      "ticker": "QQQ",
+      "shares": 1,
+      "price": 677.23,
+      "pnl": 8.05
+    },
+    {
+      "time": "2026-12-23T18:48:52-05:00",
+      "action": "BUY",
+      "ticker": "QQQ",
+      "shares": 1,
+      "price": 677.23,
       "pattern": "Momentum breakout"
     }
   ],

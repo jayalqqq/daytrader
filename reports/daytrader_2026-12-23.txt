@@ -1,10 +1,10 @@
-DAY-TRADER · Wednesday, December 23 19:27
+DAY-TRADER · Wednesday, December 23 23:48
 ----------------------------------------
-Total value:   $10,781.01
-All-time P&L:  +$781.01 (+7.81%)
-Realized P&L:  +$1,362.94
-Closed trades: 233  |  Win rate: 39%
+Total value:   $10,807.80
+All-time P&L:  +$807.80 (+8.08%)
+Realized P&L:  +$1,370.99
+Closed trades: 234  |  Win rate: 39%
 Open now:      3
-  SPY: 13 sh @ $727.31 (Momentum breakout), now $732.52 (+67.73)
-  AAPL: 1 sh @ $341.91 (ORB breakout), now $342.87 (+0.96)
-  QQQ: 1 sh @ $669.17 (Momentum breakout), now $674.45 (+5.28)
+  SPY: 13 sh @ $727.31 (Momentum breakout), now $734.46 (+92.95)
+  AAPL: 1 sh @ $341.91 (ORB breakout), now $342.34 (+0.43)
+  QQQ: 1 sh @ $677.23 (Momentum breakout), now $677.23 (+0.00)
