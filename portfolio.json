@@ -1,26 +1,26 @@
 {
-  "cash": 240.2484266091045,
+  "cash": 235.44177307517123,
   "positions": {
-    "SPY": {
-      "shares": 13,
-      "entry": 727.3099975585938,
-      "stop": 723.67,
-      "target": 734.58,
-      "pattern": "Momentum breakout"
-    },
-    "AAPL": {
-      "shares": 1,
-      "entry": 341.9100036621094,
-      "stop": 340.2,
-      "target": 345.33,
-      "pattern": "ORB breakout"
-    },
     "QQQ": {
       "shares": 1,
       "entry": 677.22998046875,
       "stop": 673.84,
       "target": 684.0,
       "pattern": "Momentum breakout"
+    },
+    "AAPL": {
+      "shares": 26,
+      "entry": 345.739990234375,
+      "stop": 344.01,
+      "target": 349.2,
+      "pattern": "Momentum breakout"
+    },
+    "AMD": {
+      "shares": 2,
+      "entry": 481.1199951171875,
+      "stop": 478.71,
+      "target": 485.93,
+      "pattern": "RSI+VWAP reversion"
     }
   },
   "history": [
@@ -3791,6 +3791,38 @@
       "shares": 1,
       "price": 677.23,
       "pattern": "Momentum breakout"
+    },
+    {
+      "time": "2026-12-24T14:23:03-05:00",
+      "action": "SELL (TAKE-PROFIT)",
+      "ticker": "SPY",
+      "shares": 13,
+      "price": 739.3,
+      "pnl": 155.86
+    },
+    {
+      "time": "2026-12-24T14:23:04-05:00",
+      "action": "SELL (TAKE-PROFIT)",
+      "ticker": "AAPL",
+      "shares": 1,
+      "price": 345.74,
+      "pnl": 3.83
+    },
+    {
+      "time": "2026-12-24T14:23:04-05:00",
+      "action": "BUY",
+      "ticker": "AAPL",
+      "shares": 26,
+      "price": 345.74,
+      "pattern": "Momentum breakout"
+    },
+    {
+      "time": "2026-12-24T14:23:06-05:00",
+      "action": "BUY",
+      "ticker": "AMD",
+      "shares": 2,
+      "price": 481.12,
+      "pattern": "RSI+VWAP reversion"
     }
   ],
   "daily_snapshots": []
