@@ -1,0 +1,10 @@
+DAY-TRADER · Friday, December 25 00:07
+----------------------------------------
+Total value:   $10,867.69
+All-time P&L:  +$867.69 (+8.68%)
+Realized P&L:  +$1,530.68
+Closed trades: 236  |  Win rate: 39%
+Open now:      3
+  QQQ: 1 sh @ $677.23 (Momentum breakout), now $680.77 (+3.54)
+  AAPL: 26 sh @ $345.74 (Momentum breakout), now $345.74 (+0.00)
+  AMD: 2 sh @ $481.12 (RSI+VWAP reversion), now $481.12 (+0.00)
