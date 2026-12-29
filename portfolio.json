@@ -1,5 +1,5 @@
 {
-  "cash": 1039.7796338844992,
+  "cash": 548.5896475868917,
   "positions": {
     "QQQ": {
       "shares": 1,
@@ -8,19 +8,19 @@
       "target": 684.0,
       "pattern": "Momentum breakout"
     },
-    "AMD": {
-      "shares": 2,
-      "entry": 481.1199951171875,
-      "stop": 478.71,
-      "target": 485.93,
-      "pattern": "RSI+VWAP reversion"
-    },
     "SPY": {
       "shares": 11,
       "entry": 738.6500244140625,
       "stop": 734.96,
       "target": 746.04,
       "pattern": "ORB breakout"
+    },
+    "META": {
+      "shares": 2,
+      "entry": 722.4650268554688,
+      "stop": 718.85,
+      "target": 729.69,
+      "pattern": "MA pullback"
     }
   },
   "history": [
@@ -3839,6 +3839,22 @@
       "shares": 11,
       "price": 738.65,
       "pattern": "ORB breakout"
+    },
+    {
+      "time": "2026-12-29T15:37:15-05:00",
+      "action": "SELL (STOP-LOSS)",
+      "ticker": "AMD",
+      "shares": 2,
+      "price": 477.47,
+      "pnl": -7.3
+    },
+    {
+      "time": "2026-12-29T15:37:16-05:00",
+      "action": "BUY",
+      "ticker": "META",
+      "shares": 2,
+      "price": 722.47,
+      "pattern": "MA pullback"
     }
   ],
   "daily_snapshots": []
