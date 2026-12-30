@@ -1,25 +1,11 @@
 {
-  "cash": 548.5896475868917,
+  "cash": 1130.439483768534,
   "positions": {
-    "QQQ": {
-      "shares": 1,
-      "entry": 677.22998046875,
-      "stop": 673.84,
-      "target": 684.0,
-      "pattern": "Momentum breakout"
-    },
-    "SPY": {
-      "shares": 11,
-      "entry": 738.6500244140625,
-      "stop": 734.96,
-      "target": 746.04,
-      "pattern": "ORB breakout"
-    },
-    "META": {
-      "shares": 2,
-      "entry": 722.4650268554688,
-      "stop": 718.85,
-      "target": 729.69,
+    "AAPL": {
+      "shares": 28,
+      "entry": 338.739990234375,
+      "stop": 337.05,
+      "target": 342.13,
       "pattern": "MA pullback"
     }
   },
@@ -3854,6 +3840,38 @@
       "ticker": "META",
       "shares": 2,
       "price": 722.47,
+      "pattern": "MA pullback"
+    },
+    {
+      "time": "2026-12-30T15:02:43-05:00",
+      "action": "SELL (STOP-LOSS)",
+      "ticker": "QQQ",
+      "shares": 1,
+      "price": 667.04,
+      "pnl": -10.19
+    },
+    {
+      "time": "2026-12-30T15:02:44-05:00",
+      "action": "SELL (STOP-LOSS)",
+      "ticker": "SPY",
+      "shares": 11,
+      "price": 727.93,
+      "pnl": -117.92
+    },
+    {
+      "time": "2026-12-30T15:02:44-05:00",
+      "action": "SELL (STOP-LOSS)",
+      "ticker": "META",
+      "shares": 2,
+      "price": 701.04,
+      "pnl": -42.85
+    },
+    {
+      "time": "2026-12-30T15:02:45-05:00",
+      "action": "BUY",
+      "ticker": "AAPL",
+      "shares": 28,
+      "price": 338.74,
       "pattern": "MA pullback"
     }
   ],
