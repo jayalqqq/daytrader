@@ -1,5 +1,5 @@
 {
-  "cash": 1130.439483768534,
+  "cash": 355.2320664406533,
   "positions": {
     "AAPL": {
       "shares": 28,
@@ -7,6 +7,13 @@
       "stop": 337.05,
       "target": 342.13,
       "pattern": "MA pullback"
+    },
+    "TSLA": {
+      "shares": 2,
+      "entry": 387.4100036621094,
+      "stop": 385.47,
+      "target": 391.28,
+      "pattern": "Momentum breakout"
     }
   },
   "history": [
@@ -3873,6 +3880,14 @@
       "shares": 28,
       "price": 338.74,
       "pattern": "MA pullback"
+    },
+    {
+      "time": "2026-12-30T19:59:43-05:00",
+      "action": "BUY",
+      "ticker": "TSLA",
+      "shares": 2,
+      "price": 387.41,
+      "pattern": "Momentum breakout"
     }
   ],
   "daily_snapshots": []
