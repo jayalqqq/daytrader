@@ -1,0 +1,10 @@
+DAY-TRADER · Friday, January 01 01:21
+----------------------------------------
+Total value:   $10,556.93
+All-time P&L:  +$556.93 (+5.57%)
+Realized P&L:  +$1,248.00
+Closed trades: 242  |  Win rate: 38%
+Open now:      3
+  TSLA: 2 sh @ $387.41 (Momentum breakout), now $389.78 (+4.74)
+  SPY: 12 sh @ $723.09 (MA pullback), now $723.09 (+0.00)
+  QQQ: 1 sh @ $662.47 (MA pullback), now $662.47 (+0.00)

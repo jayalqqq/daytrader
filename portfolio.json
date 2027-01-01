@@ -1,19 +1,26 @@
 {
-  "cash": 355.2320664406533,
+  "cash": 437.81613583762714,
   "positions": {
-    "AAPL": {
-      "shares": 28,
-      "entry": 338.739990234375,
-      "stop": 337.05,
-      "target": 342.13,
-      "pattern": "MA pullback"
-    },
     "TSLA": {
       "shares": 2,
       "entry": 387.4100036621094,
       "stop": 385.47,
       "target": 391.28,
       "pattern": "Momentum breakout"
+    },
+    "SPY": {
+      "shares": 12,
+      "entry": 723.0900268554688,
+      "stop": 719.47,
+      "target": 730.32,
+      "pattern": "MA pullback"
+    },
+    "QQQ": {
+      "shares": 1,
+      "entry": 662.469970703125,
+      "stop": 659.16,
+      "target": 669.09,
+      "pattern": "MA pullback"
     }
   },
   "history": [
@@ -3888,6 +3895,30 @@
       "shares": 2,
       "price": 387.41,
       "pattern": "Momentum breakout"
+    },
+    {
+      "time": "2026-12-31T20:21:16-05:00",
+      "action": "SELL (STOP-LOSS)",
+      "ticker": "AAPL",
+      "shares": 28,
+      "price": 336.84,
+      "pnl": -53.2
+    },
+    {
+      "time": "2026-12-31T20:21:17-05:00",
+      "action": "BUY",
+      "ticker": "SPY",
+      "shares": 12,
+      "price": 723.09,
+      "pattern": "MA pullback"
+    },
+    {
+      "time": "2026-12-31T20:21:17-05:00",
+      "action": "BUY",
+      "ticker": "QQQ",
+      "shares": 1,
+      "price": 662.47,
+      "pattern": "MA pullback"
     }
   ],
   "daily_snapshots": []
